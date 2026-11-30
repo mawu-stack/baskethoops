@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Basket Hoops</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><div><small>ARCADE SHOOTOUT</small><h1>Basket Hoops</h1></div><button id="restart">New game</button></header>
+<div class="scoreboard"><div>You <strong id="player">0</strong></div><p id="round">Round 1 / 6</p><div>Rival AI <strong id="rival">0</strong></div></div>
+<section aria-label="Basketball court">
+<canvas id="court" width="880" height="470" aria-label="Drag backward from the basketball and release to shoot. Keyboard controls are below."></canvas>
+</section>
+<div class="controls">
+<div><p id="status" role="status">Your shot</p><p class="hint">Pull the ball back and release, or adjust the aim below.</p></div>
+<label>Angle <input id="angle" type="range" min="28" max="70" value="46"></label>
+<label>Power <input id="power" type="range" min="410" max="850" value="590"></label>
+<button id="shoot">Shoot</button>
+</div>
+<p class="rules">Six shots each. Every basket is worth one point.</p>
+</main><script type="module" src="game.mjs"></script>
+</html>
